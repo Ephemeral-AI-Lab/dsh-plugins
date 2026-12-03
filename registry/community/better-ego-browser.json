@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "better-ego-browser",
+  "source": "community",
+  "displayName": "better-ego-browser",
+  "description": "Connect DSH to the official ego lite app installed on macOS or Windows over authenticated loopback HTTP for task spaces, navigation, page reading, clicks, form input and screenshots. Requires the official desktop app and CLI.",
+  "descriptionZh": "通过带认证的本机 HTTP 连接macOS 或 Windows 上已安装的官方 ego lite，提供任务空间、导航、页面读取、点击、表单输入和截图；需要官方桌面应用和 CLI。",
+  "author": { "name": "cyrus-xc", "url": "https://github.com/cyrus-xc" },
+  "links": {
+    "repo": "https://github.com/cyrus-xc/better-ego-browser",
+    "docs": "https://github.com/cyrus-xc/better-ego-browser/blob/main/README.en.md",
+    "npm": "https://www.npmjs.com/package/@cyrusxc5/better-ego-browser"
+  },
+  "license": "MIT",
+  "category": "tools",
+  "status": "beta",
+  "surfaces": { "server": {} },
+  "provides": { "tools": ["ego_loopback_browser"], "commands": ["/ego-browser"] },
+  "install": {
+    "rows": [{
+      "id": "ego-lite-official",
+      "name": "@cyrusxc5/better-ego-browser",
+      "npm": { "spec": "@cyrusxc5/better-ego-browser@0.4.0" }
+    }]
+  },
+  "engines": { "node": ">=22", "dsh": ">=0.2.0-rc.1" },
+  "capabilities": ["network", "local-process-execution", "fs-read", "fs-write", "signed-in-browser-access"],
+  "verified": {
+    "at": "2026-12-03",
+    "packages": [{
+      "name": "@cyrusxc5/better-ego-browser",
+      "version": "0.4.0",
+      "integrity": "sha512-36Fc1oN4Q+EXxOj3bf6PvjOSglSlxiNnDuKvKNgU2zmzfZYsYvhBpItEAb50KktfMyAjagkis0FtN4kiMIfuJA=="
+    }]
+  }
+}
