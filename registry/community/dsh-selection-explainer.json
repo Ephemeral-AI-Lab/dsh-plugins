@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "dsh-selection-explainer",
+  "source": "community",
+  "displayName": "Selection Explainer",
+  "description": "Explains text selected in a DSH conversation in a floating card, in context: terms, commands, arguments and error codes. No message is sent and nothing is written to the session.",
+  "descriptionZh": "选中 DSH 会话里的文字，就地弹出小卡片结合上下文解释术语、命令、参数与报错码；不发消息、不写会话。",
+  "author": { "name": "EoLW", "url": "https://github.com/EoLW" },
+  "links": {
+    "repo": "https://github.com/EoLW/dsh-selection-explainer",
+    "docs": "https://github.com/EoLW/dsh-selection-explainer/blob/main/README.md",
+    "npm": "https://www.npmjs.com/package/dsh-selection-explainer"
+  },
+  "license": "MIT",
+  "category": "ui",
+  "status": "beta",
+  "surfaces": { "server": {}, "web": { "clientModule": true } },
+  "install": {
+    "rows": [
+      {
+        "id": "dsh-selection-explainer",
+        "name": "dsh-selection-explainer",
+        "npm": { "spec": "dsh-selection-explainer@0.10.1" },
+        "github": { "repo": "EoLW/dsh-selection-explainer", "ref": "5151706b1e5057e8c2d01e887d79ab52348f5027", "subdir": "." }
+      }
+    ]
+  },
+  "engines": { "dsh": ">=0.2.2-rc.3", "node": ">=20" },
+  "verified": {
+    "at": "2026-12-08",
+    "packages": [{ "name": "dsh-selection-explainer", "version": "0.10.1" }]
+  }
+}
