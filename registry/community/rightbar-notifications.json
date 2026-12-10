@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "rightbar-notifications",
+  "source": "community",
+  "displayName": "Rightbar Notifications",
+  "description": "Right-sidebar notifications for DeepSeek Harness: pending approvals and questions, finished sessions, inline decisions and a left-sidebar bell.",
+  "descriptionZh": "为 DeepSeek Harness 增加右侧栏通知，显示待审批、待回答问题与已完成会话，并提供内联决策和左侧栏铃铛。",
+  "author": { "name": "poyarkoff", "url": "https://github.com/poyarkoff" },
+  "links": {
+    "repo": "https://github.com/poyarkoff/dsh-plugins.rightbar-notifications",
+    "docs": "https://github.com/poyarkoff/dsh-plugins.rightbar-notifications#readme",
+    "npm": "https://www.npmjs.com/package/dsh-plugin-rightbar-notifications"
+  },
+  "license": "MIT",
+  "category": "ui",
+  "status": "beta",
+  "surfaces": { "web": { "clientModule": true } },
+  "provides": {},
+  "install": {
+    "rows": [
+      {
+        "id": "rightbar-notifications",
+        "name": "dsh-plugin-rightbar-notifications",
+        "npm": { "spec": "dsh-plugin-rightbar-notifications@0.2.7" }
+      }
+    ]
+  },
+  "capabilities": ["session-write"],
+  "verified": {
+    "at": "2026-12-10",
+    "packages": [
+      { "name": "dsh-plugin-rightbar-notifications", "version": "0.2.7", "integrity": "sha512-wKiuj0VLumNsi4ks81/QT+DqPzYI2b1xZKPQBHF4FGf9DSnranYk7JifFAKHzjPP8DTKMtnNiyeqVe/ddpB0Ow==" }
+    ]
+  }
+}
