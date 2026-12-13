@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "dsh-sidechat-plus",
+  "source": "community",
+  "displayName": "SideChat Plus",
+  "description": "Quote side chat messages, trace a branch to its source and track replies across sessions. Uses the official SideChat and session tools in Harness Desktop.",
+  "descriptionZh": "引用侧聊消息，追溯分支来源，跟踪跨会话投递与回信。复用 Harness Desktop 的官方侧边对话和会话工具。",
+  "author": {
+    "name": "leliu",
+    "url": "https://github.com/leliu"
+  },
+  "links": {
+    "repo": "https://github.com/leliu/dsh-sidechat-plus",
+    "docs": "https://github.com/leliu/dsh-sidechat-plus/blob/e048d6e756c03510e975e6178688c2708cf0bd5d/README.en.md"
+  },
+  "license": "MIT",
+  "category": "ui",
+  "status": "beta",
+  "surfaces": {
+    "server": {},
+    "web": {
+      "clientModule": true
+    }
+  },
+  "provides": {
+    "tools": [
+      "sidechat_relations",
+      "sidechat_history",
+      "sidechat_wait",
+      "sidechat_delivery_options"
+    ],
+    "commands": [
+      "/sideplus"
+    ]
+  },
+  "install": {
+    "rows": [
+      {
+        "id": "sidechat-plus",
+        "name": "dsh-sidechat-plus",
+        "github": {
+          "repo": "leliu/dsh-sidechat-plus",
+          "ref": "e048d6e756c03510e975e6178688c2708cf0bd5d"
+        }
+      }
+    ]
+  },
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  },
+  "capabilities": [
+    "fs-read",
+    "fs-write",
+    "shell",
+    "git-worktree",
+    "session-read",
+    "session-write",
+    "local-storage",
+    "network-via-harness"
+  ],
+  "verified": {
+    "at": "2026-12-13",
+    "packages": [
+      {
+        "name": "dsh-sidechat-plus",
+        "version": "0.2.0"
+      }
+    ]
+  }
+}
