@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "dsh-ephemeral-chat",
+  "source": "community",
+  "displayName": "Ephemeral Chat",
+  "description": "Select text in a DSH conversation to open an ephemeral side chat for quick explanations, without writing to the main session.",
+  "descriptionZh": "在 DSH 会话中选中文本即可打开临时侧边对话进行追问，不写入主会话记录。",
+  "author": {
+    "name": "ZZM",
+    "url": "https://github.com/ZZM-6"
+  },
+  "links": {
+    "repo": "https://github.com/ZZM-6/dsh-ephemeral-chat",
+    "docs": "https://github.com/ZZM-6/dsh-ephemeral-chat/blob/main/README.md"
+  },
+  "license": "MIT",
+  "category": "ui",
+  "status": "beta",
+  "surfaces": {
+    "web": {
+      "clientModule": true
+    }
+  },
+  "install": {
+    "rows": [
+      {
+        "id": "dsh-ephemeral-chat",
+        "name": "dsh-ephemeral-chat",
+        "activation": "bundle",
+        "github": {
+          "repo": "ZZM-6/dsh-ephemeral-chat",
+          "ref": "11c9357bc1f89a2dc1766de3f8a126220948b35a"
+        }
+      }
+    ]
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.5",
+    "node": ">=20"
+  },
+  "capabilities": [
+    "network"
+  ],
+  "verified": {
+    "at": "2026-12-15",
+    "packages": [
+      {
+        "name": "dsh-ephemeral-chat",
+        "version": "0.1.0"
+      }
+    ]
+  }
+}
