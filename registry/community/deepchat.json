@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "deepchat",
+  "source": "community",
+  "displayName": "DeepChat",
+  "description": "Direct and group chats with unread counts in the DSH sidebar. Opening the panel starts a local helper on Apple silicon Macs or Windows x64. Desktop users can also pair for P2P text chat without an account.",
+  "descriptionZh": "在 DSH 侧栏私聊、群聊和查看未读数。打开面板时启动本机程序，支持 Apple 芯片 Mac 和 Windows x64。两台电脑也可免注册配对进行点对点文字聊天。",
+  "author": {
+    "name": "Brickkkkkk",
+    "url": "https://github.com/Brickkkkkk"
+  },
+  "links": {
+    "repo": "https://github.com/Brickkkkkk/DeepChat",
+    "docs": "https://github.com/Brickkkkkk/DeepChat/blob/main/README.md"
+  },
+  "license": "NOASSERTION",
+  "category": "ui",
+  "status": "beta",
+  "surfaces": {
+    "web": {
+      "clientModule": true
+    }
+  },
+  "provides": {},
+  "install": {
+    "rows": [
+      {
+        "id": "dsh-plugin-dchat-lite",
+        "name": "dsh-plugin-dchat-lite",
+        "github": {
+          "repo": "Brickkkkkk/DeepChat",
+          "ref": "47d6827cb4ef46b4627b8f2a3d9f425f621e5909"
+        }
+      }
+    ]
+  },
+  "capabilities": [
+    "network",
+    "loopback-http",
+    "native-binary",
+    "process-exec",
+    "fs-read",
+    "fs-write",
+    "credentials",
+    "optional-dsh-balance-read"
+  ],
+  "verified": {
+    "at": "2026-12-25",
+    "packages": [
+      {
+        "name": "dsh-plugin-dchat-lite",
+        "version": "0.9.0"
+      }
+    ]
+  }
+}
